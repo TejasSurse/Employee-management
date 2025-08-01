@@ -1,0 +1,31 @@
+/* Custom styles to complement Bootstrap */
+.container {
+  max-width: 900px;
+}
+
+/* Ensure cards have a smooth hover effect */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Style for buttons */
+.btn-primary {
+  transition: background-color 0.3s ease;
+}
+
+/* Animation for form inputs */
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Responsive table adjustments */
+.table-responsive {
+  overflow-x: auto;
+}
